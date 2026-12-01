@@ -1,79 +1,97 @@
 # SmartResolve
 
-SmartResolve is a synthetic-data IT incident response MVP for a university class. It unifies ticket intake, network and security signals, incident correlation, and technician recommendations.
+SmartResolve combines service desk ticketing, incident investigation, monitored endpoint availability, and synthetic security monitoring. The React and Vite frontend uses a FastAPI API with SQLAlchemy and SQLite.
 
-## Architecture
+## Start locally
 
-- `backend/app/routers/`: feature-owned HTTP APIs (`tickets`, `incidents`, `network`, `security`, `technicians`, `dashboard`).
-- `backend/app/services/`: transparent business rules for classification, priority, similarity, anomaly/risk detection, and recommendations.
-- `backend/app/models/`: SQLAlchemy SQLite tables. `seed.py` creates the Woodward demonstration scenario.
-- `frontend/src/pages/`: API-backed operations dashboard, ticket intake, network actions, and incident detail/workflow.
-- `backend/app/routers/auth.py` and `portal.py`: local account registration/sign-in, user ticket ownership, follow-up messages, and controlled rule-based support guidance.
-- `frontend/src/pages/Connect.jsx`: separate user portal at `/connect`.
-
-## Separate portals and local authentication
-
-- **SmartResolve Connect:** `http://localhost:5173/connect`. Users can register, sign in, chat with the rule-based support assistant, submit tickets, and track their own tickets and updates.
-- **SmartResolve Operations:** `http://localhost:5173/operations`. Technicians and admins sign in with accounts provisioned locally. User accounts cannot open this portal; the frontend checks `/api/auth/me` and the backend also rejects unauthorized API requests.
-
-Passwords use salted PBKDF2-SHA256 hashes. Signed bearer sessions expire after 24 hours. Operations tickets, incidents, network events, dashboard analytics, and technician APIs require technician or admin roles. Technician roster create/edit/delete operations require admin. Security event endpoints and security evidence on incidents require explicit security access (or admin). Users can only read or update messages on their own tickets. Technician replies are user-visible ticket updates, and ticket status is refreshed in Connect periodically.
-
-Public registration always creates the `user` role, even if a caller submits a different role field. Create an Operations account with the local-only CLI. It runs the existing safe database migrations and synthetic seed before creating the account, so you do not need to access real university accounts or start the API first.
+Run these commands from the repository root in Terminal 1. Reuse the existing `.venv` and database if you already have them. Startup applies additive schema changes.
 
 ```bash
-cd "/Users/ompanchal/Desktop/SmartResolve APP/backend"
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
+pip install -r backend/requirements.txt
+cd backend
 export SMARTRESOLVE_ENV=development
-PYTHONPATH=. python -m app.provision --local-demo
+export SMARTRESOLVE_DEMO_ENABLED=1
+python -m app.provision --local-demo
+python -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
 ```
 
-The explicitly opted-in local defaults are **`demo.technician@smartresolve.local`** / **`SmartResolve-Demo-Only-2026!`**. These are local capstone demo credentials only; they are not UNC Charlotte accounts and must never be used in production. Override them with `SMARTRESOLVE_DEMO_TECH_EMAIL`, `SMARTRESOLVE_DEMO_TECH_PASSWORD`, and `SMARTRESOLVE_DEMO_TECH_NAME` if desired. The demo account is linked to the seeded Maya Chen technician and is authorized for synthetic security events.
+In Terminal 2, from the repository root:
 
-Provisioning is repeatable: if that matching technician account already exists, the command leaves it untouched. To explicitly reset its password to the configured value (or the local default), run `PYTHONPATH=. python -m app.provision --local-demo --reset-password`. A production `SMARTRESOLVE_ENV` blocks local-demo mode. For a separately named Operations account, use `--email`, `--name`, and `--technician-id`; the CLI prompts for its password without echoing it. For local system administration, provision an admin with `--admin`; public registration cannot assign roles.
-
-Set `SMARTRESOLVE_SECRET_KEY` to a long random value to keep tokens valid across backend restarts; if omitted, a private per-process random key is used and sessions expire when the server restarts. Set `VITE_API_URL` to the API origin when it is not `http://127.0.0.1:8000`.
-
-## Run locally
-
-Terminal 1 — provision the local technician, then start the backend:
 ```bash
-cd "/Users/ompanchal/Desktop/SmartResolve APP/backend"
-source .venv/bin/activate
-export SMARTRESOLVE_ENV=development
-export SMARTRESOLVE_SECRET_KEY="$(python3 -c 'import secrets; print(secrets.token_urlsafe(48))')"
-PYTHONPATH=. python -m app.provision --local-demo
-uvicorn app.main:app --reload
+cd frontend
+npm ci
+npm run dev -- --host 127.0.0.1 --port 5173
 ```
 
-Terminal 2 — frontend:
+- **SmartResolve Operations** opens at `http://127.0.0.1:5173/operations`. Sign in with an existing technician account or the local-only account provisioned above. The CLI uses the existing local demo settings in [app/provision.py](backend/app/provision.py). Set `SMARTRESOLVE_DEMO_TECH_EMAIL` and `SMARTRESOLVE_DEMO_TECH_PASSWORD` before provisioning to use your own local credentials. Provisioning preserves an existing account and password.
+- **SmartResolve Connect** opens at `http://127.0.0.1:5173/connect`. Register or sign in as a user to submit tickets, use the rule-based support assistant, and track your own requests.
+- API docs are at `http://127.0.0.1:8000/docs`. Override the frontend API origin with `VITE_API_URL` when using another port.
+
+Use a separate SQLite database for production by setting `SMARTRESOLVE_DATABASE_URL` to its absolute SQLite URL. Set `SMARTRESOLVE_ENV=production` and supply a private `SMARTRESOLVE_SECRET_KEY` for durable sessions. Production mode always disables the scenario controls and demo seeding. The server uses `backend/smartresolve.db` by default when started from `backend`.
+
+## Demo Control Center
+
+Sign in to Operations and select **Demo Control Center**. Run one scenario or use **Load Demo Dataset**. Security-capable technicians and admins can run suspicious login, load the combined dataset, and reset it. Other technicians can run the network and service desk scenarios.
+
+| Control | Records and follow-up |
+| --- | --- |
+| Trigger Network Outage | Records failed Atkins Library endpoint checks, creates related Wi-Fi tickets, and recommends a linked incident. Accept the recommendation in Incidents to open an investigation. |
+| Trigger Suspicious Login Activity | Creates an account-access ticket and related synthetic login, lockout, phishing, account, endpoint, and unauthorized-access signals. Open Security Monitoring for the risk breakdown and linked recommendation. |
+| Trigger Classroom AV Failure | Creates related projector tickets for Woodward Hall, Room 120. Review similarity, possible duplicates, and assignment recommendations. Use **Recommended incident groups** in Incidents to create an investigation. |
+| Trigger Duplicate Tickets | Creates two docking station reports for the same room. Inspect the possible duplicate recommendation in ticket details. |
+| Trigger Campus-Wide Software Issue | Creates LockDown Browser tickets for three affected cohorts with 135 reported users. Review the group in Incidents to open a case using the combined impact. |
+| Simulate Network Recovery | Persists a successful endpoint check and recovery evidence. Ticket and incident closure requires technician action. |
+| Simulate Unknown Status | Records an inconclusive endpoint check and displays Unknown. |
+| Load Demo Dataset | Loads the outage, login, classroom, duplicate, and software scenarios in one transaction. |
+| Reset Generated Demo Data | Prompts for confirmation, removes explicitly generated records and dependent links, and restores the configured demo endpoint from retained history. User-created records, staff accounts, and manually created incidents are retained. |
+
+Rerunning a scenario reuses its generated records until reset. Recovery and Unknown are monitoring transitions. The dashboard and Operations pages refresh on updates and poll every 20 seconds.
+
+The Building Network Availability Monitor reports the status of configured endpoints. Tests and placeholders appear under the test filter. Simulated checks are labeled **Simulated Demo**. Checks run every 120 seconds by default. Configure `SMARTRESOLVE_MONITOR_INTERVAL_SECONDS` between 30 and 3600 seconds. An endpoint becomes Unknown when disabled, inconclusive, or stale. Stored dates are interpreted as UTC and availability APIs send explicit UTC offsets. The browser displays those dates in its local timezone. Network Availability defaults to campus endpoints, with a separate toggle for test endpoints. Its 24-hour success rate divides successful checks by all valid checks, excludes Unknown checks, and requires at least two valid results. For live monitoring, only enter health-check URLs you own or are authorized to check, and add them to the server's exact `SMARTRESOLVE_APPROVED_ENDPOINTS` allowlist. Separate multiple entries with semicolons.
+
+## Database and API changes
+
+Startup adds nullable timestamps and demo identifiers to existing SQLite tables, along with security and incident investigation fields. The new `investigation_entries` table records technician notes, status changes, assignments, links, and resolution history. The additive `dismissed_recommendations` table remembers dismissed ticket-group fingerprints. Existing tables and records are retained. The legacy seeded examples are separate from scenario-generated records and survive a scenario reset.
+
+- `GET /api/demo` reports whether the center is enabled. `POST /api/demo/{action}` triggers or resets scenarios. Reset requires `{"confirm":true}`.
+- `GET /api/tickets/{id}/intelligence` provides category evidence, priority factors, similar tickets, incident links, and assignment recommendations. Ticket PATCH accepts a category correction.
+- `POST /api/incidents`, `GET /api/incidents/recommendations`, and `PATCH /api/incidents/{id}` support incident creation and investigation. Use PUT or DELETE on `/api/incidents/{id}/tickets/{ticket_id}` to change links.
+- `GET` and `PATCH /api/security-events/{id}` expose authorized event details and investigation updates. The security list includes linked incident counts. Incident recommendations have review, accept, and dismiss actions. Recommendations based on tickets use category, equipment or service text, location, and a 48-hour submission window. Reported impact is a sum across tickets.
+- `GET /api/network-availability/{id}/suggestion` includes recovery evidence. `GET /api/network-availability/{id}/availability-summary` returns 24-hour counts, observed status transitions, and the success rate when supported. History accepts an offset. The dashboard includes recent investigation activity and a separate exact Open-status count.
+
+## Verify
+
+From the repository root:
+
 ```bash
-cd "/Users/ompanchal/Desktop/SmartResolve APP/frontend"
-npm install
-npm run dev
+(cd backend && ../.venv/bin/python -m pytest)
+(cd frontend && npm test && npm run build)
+git diff --check
 ```
 
-Open `http://localhost:5173`. The API docs are at `http://localhost:8000/docs`.
-Open `http://localhost:5173/connect` for SmartResolve Connect.
-Open `http://localhost:5173/operations` for SmartResolve Operations.
-On the login page, choose **Technician Login** and enter the local demo credentials above. For Connect, choose **User Login** and register a separate user account.
+The backend tests use a temporary SQLite database. They cover both portal roles, ticket classification and assignment, incident workflows, network transitions, security scoring, repeat scenario runs, dashboard counts, and reset safety. The capstone uses rule-based classification, risk, and recommendations. Technicians confirm investigation findings and closures. The project does not connect to university security logs.
 
-## Demo flow
+## Implementation files
 
-The seed data includes three Woodward Wi-Fi tickets and a 240 ms / 21% packet-loss event. Visit **Network**, create any anomaly (or use the seeded one), then correlation runs automatically. Open **Incidents** to inspect linked evidence and move it from Open → Investigating → Resolved.
+- **Database and startup** — `backend/app/{main,migrations,seed}.py`, `backend/app/models/__init__.py`, and `backend/app/schemas/__init__.py`.
+- **HTTP APIs** — `backend/app/routers/{availability,dashboard,demo,incidents,network,portal,security,technicians,tickets}.py`.
+- **Rules and workflows** — `backend/app/services/{availability,clock,correlation,demo,demo_config,intelligence,investigations,locations,monitor_scheduler,workload}.py`.
+- **Operations UI** — `frontend/src/{App.jsx,index.css}`, `frontend/src/components/{InvestigationForm,MetricCard,OperationsDialog,Sidebar}.jsx`, `frontend/src/pages/{Dashboard,Demo,Incidents,Network,Security,Tickets}.jsx`, and `frontend/src/services/{dashboard,navigation,operations}.js`.
+- **Verification and setup** — `backend/tests/{conftest,test_dashboard_consistency,test_demo_workflows,test_operations_refinement,test_services}.py`, `frontend/src/services/navigation.test.js`, `.gitignore`, and this README.
 
-### Building availability monitor
+## Capstone presentation dataset
 
-The **Network Monitoring** page and Operations overview show availability for one endpoint per building. These are synthetic examples, not UNC Charlotte network measurements. Seeded states include Online (Woodward Hall and CCI), Offline (Atkins Library), Unknown (Student Union), and a deterministic status cycle (Demo Cycle Building). Each source is labeled **Simulated Demo**. The dashboard metrics are calculated from configured endpoints and their latest effective availability state. The backend runs a monitoring cycle every two minutes by default. Set `SMARTRESOLVE_MONITOR_INTERVAL_SECONDS` to a value from 30 to 3600 seconds to change it. Set `SMARTRESOLVE_MONITOR_ENABLED=false` only when intentionally disabling backend checks (for example, in tests). Operations views and Connect outage notices poll separately every 20 seconds. A database lease elects one worker to run checks when multiple API workers or reload processes are active.
-
-Authorized Operations accounts can inspect history, run a check (rate-limited to once per 15 seconds per endpoint), and review ticket correlations. Offline status requires the configured number of consecutive failed checks. Stale data (more than three monitoring intervals old) and missing checks are shown as Unknown with a reason. An incident is only created or linked after a technician explicitly reviews the evidence. Admin accounts can add a demo endpoint with an Online, Offline, Unknown, or repeatable status cycle scenario. The cycle follows a persisted deterministic sequence of Online, Online, Failed, Failed, Unknown; it does not change on page refresh. A threshold of `1` is useful when demonstrating an immediate Offline result; a threshold of `2` requires two failed checks. The user portal only shows an outage notice when the requested building matches an Offline monitor, and still permits ticket submission.
-
-Live monitoring is optional and disabled unless the server operator explicitly allowlists an endpoint. Set `SMARTRESOLVE_APPROVED_ENDPOINTS` on the backend to exact semicolon-separated HTTP(S) health-check URLs before configuring them in Operations. The service checks approved URLs only; it rejects IP literals, private/reserved DNS results, redirects, nonstandard ports, metadata hosts, and unapproved URLs. Configure only endpoints you own or have permission to check. Response time and status describe that single URL, not every network service in the building. Live checks are manually triggered and do not execute arbitrary scans.
-
-## Test
+Choose **Demonstration → Demo Control Center → Load Capstone Dataset** with a security-authorized Operations account. From the repository root, the equivalent terminal command is:
 
 ```bash
 cd backend
-PYTHONPATH=. pytest
+SMARTRESOLVE_DEMO_ENABLED=1 ../.venv/bin/python -m app.seed --capstone
 ```
+
+The loader adds 20 tagged tickets, eight linked incidents, 12 fictional security signals, and up to three tagged technician profiles. It configures eight simulated building monitors and records a five-check history for each. Existing accounts, tickets, incidents, and monitor configurations are retained. Existing matching simulated monitors are reused, so workspace totals can exceed the capstone cohort counts.
+
+For the walkthrough, open the Atkins Library incident and inspect its linked Wi-Fi tickets and endpoint failures. Then use **Simulate Network Recovery** to record a successful check while keeping the investigation open. In **Incidents**, the unlinked Woodward 142 Zoom Room camera reports demonstrate an incident recommendation. In **Security Monitoring**, the suspicious MFA and simulated payroll cases demonstrate scoring, evidence, and timelines. Keep demo mode and the monitoring scheduler enabled so the endpoint checks stay current.
+
+Repeated loads reuse the tagged records and preserve technician updates. The confirmed reset removes generated tickets, incidents, events, and checks. Technician profiles are retained because they may have acquired ordinary assignments.

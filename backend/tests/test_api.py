@@ -173,7 +173,7 @@ def test_portal_auth_private_tickets_and_assistant_confirmation_boundary():
         assert client.post(f"/api/portal/tickets/{ticket_id}/messages",headers=headers_two,json={"body":"Private follow-up"}).status_code == 404
         assistant = client.post("/api/portal/assistant",headers=headers_one,json={"message":"The classroom projector is blank"})
         assert assistant.status_code == 200
-        assert assistant.json()["mode"] == "rule-based"
+        assert assistant.json()["mode"] == "knowledge-based"
         assert assistant.json()["ticket_created"] is False
         valid_login=client.post("/api/auth/login",json={"email":"alex@example.edu","password":"correct-horse-123"})
         assert valid_login.status_code==200 and valid_login.json()["user"]["role"]=="user"

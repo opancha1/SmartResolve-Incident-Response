@@ -93,10 +93,12 @@ class UserOut(BaseModel):
     can_view_security: bool = False
     model_config = {"from_attributes": True}
 class ChatRequest(BaseModel):
+    model_config = {"str_strip_whitespace": True}
+    conversation_id: int | None = Field(default=None, gt=0)
     message: str = Field(min_length=1, max_length=2000)
-    history: list[dict] = Field(default_factory=list, max_length=20)
 
 class PortalTicketCreate(BaseModel):
+    assistant_conversation_id: int | None = Field(default=None, gt=0)
     model_config = {"str_strip_whitespace": True}
     title: str = Field(min_length=3, max_length=160)
     description: str = Field(min_length=3, max_length=5000)

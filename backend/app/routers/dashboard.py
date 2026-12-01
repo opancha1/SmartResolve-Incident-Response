@@ -1,9 +1,10 @@
 from fastapi import APIRouter, Depends
+from sqlalchemy import func
 from sqlalchemy.orm import Session
 from app.database import get_db
 from app.services.locations import test_endpoint
 from app.services.clock import wire_utc
-from app.models import AvailabilityState, Incident, InvestigationEntry, MonitoredEndpoint, NetworkEvent, SecurityEvent, Ticket, User
+from app.models import AvailabilityState, Incident, InvestigationEntry, MonitoredEndpoint, NetworkEvent, SecurityEvent, SupportConversation, Ticket, User
 from app.schemas import IncidentOut, NetworkOut, SecurityOut, TicketOut
 from app.services.auth import require_roles
 from app.services.availability import effective_endpoint_status
@@ -54,7 +55,18 @@ def dashboard(db: Session = Depends(get_db), user: User = Depends(operations)):
                              "response_ms": state.response_ms if state and status != "Unknown" else None})
     statuses = [item["status"] for item in availability]
     campus = [item for item in availability if not test_endpoint(item["building"])]
+    outcomes = dict(db.query(SupportConversation.outcome, func.count()).group_by(SupportConversation.outcome))
+    category = SupportConversation.context["facts"]["category"].as_string()
+    categories = db.query(category, func.count().label("total")).filter(category.is_not(None)).group_by(
+        category).order_by(func.count().desc(), category).limit(3).all()
+    sessions = sum(outcomes.values())
+    resolved = outcomes.get("resolved", 0)
     return {
+        "support_assistant": {
+            "sessions": sessions, "resolved": resolved, "tickets": outcomes.get("ticket_created", 0),
+            "resolution_rate": round(100 * resolved / sessions, 1) if sessions else None,
+            "categories": [{"name": name, "count": count} for name, count in categories],
+        },
         "metrics": {
             "open_tickets": sum(ticket.status != "Resolved" for ticket in tickets),
             "open_status_tickets": sum(ticket.status == "Open" for ticket in tickets),

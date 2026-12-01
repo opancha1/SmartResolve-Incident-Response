@@ -1,0 +1,1785 @@
+{
+  "sources": {
+    "room": {
+      "title": "UNC Charlotte Classroom Support & Technology",
+      "url": "https://dpl.charlotte.edu/faculty-and-staff-services/classroom-support-technology/"
+    },
+    "display": {
+      "title": "Microsoft: Troubleshoot external monitor connections",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshoot-external-monitor-connections-in-windows"
+    },
+    "macdisplay": {
+      "title": "Apple: If your external display is dark or low resolution",
+      "url": "https://support.apple.com/en-us/102501"
+    },
+    "usb": {
+      "title": "Microsoft: Fix USB-C problems in Windows",
+      "url": "https://support.microsoft.com/en-gb/windows/hardware/usb/fix-usb-c-problems-in-windows?nochrome=true"
+    },
+    "zoom": {
+      "title": "Zoom: Troubleshooting camera issues during a meeting",
+      "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0068908"
+    },
+    "zoomaudio": {
+      "title": "Zoom: Frequently asked questions",
+      "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0063407&view=Schedule"
+    },
+    "zoomlaptop": {
+      "title": "Zoom: Using Zoom on a laptop",
+      "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0062863"
+    },
+    "teams": {
+      "title": "Microsoft: Manage your device settings in Microsoft Teams",
+      "url": "https://support.microsoft.com/en-us/teams/notifications-settings/manage-your-device-settings-in-microsoft-teams"
+    },
+    "teamscam": {
+      "title": "Microsoft: My camera isn't working in Teams",
+      "url": "https://support.microsoft.com/en-us/teams/meetings/my-camera-isn-t-working-in-microsoft-teams"
+    },
+    "mic": {
+      "title": "Microsoft: Fix microphone problems",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/drivers/fix-microphone-problems?nochrome=true"
+    },
+    "windows": {
+      "title": "Microsoft: Windows troubleshooters",
+      "url": "https://support.microsoft.com/en-us/support/get-help/windows-troubleshooters"
+    },
+    "chrome": {
+      "title": "Google: Use your camera and microphone in Chrome",
+      "url": "https://support.google.com/chrome/answer/2693767?co=GENIE"
+    },
+    "wifi": {
+      "title": "Microsoft: Fix Wi-Fi connection issues in Windows",
+      "url": "https://support.microsoft.com/en-gb/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows?nochrome=true"
+    },
+    "macwifi": {
+      "title": "Apple: Mac Wi-Fi internet troubleshooting",
+      "url": "https://support.apple.com/en-gb/101588"
+    },
+    "eduroam": {
+      "title": "UNC Charlotte OneIT: Eduroam wireless update",
+      "url": "https://oneit.charlotte.edu/2025/07/02/eduroam-wireless-update-july-2025/"
+    },
+    "vpn": {
+      "title": "UNC Charlotte OneIT: Install the UNC Charlotte VPN on a personal computer",
+      "url": "https://services.help.charlotte.edu/TDClient/33/Portal/KB/PrintArticle?ID=674"
+    },
+    "printer": {
+      "title": "Microsoft: Troubleshooting offline printer problems",
+      "url": "https://support.microsoft.com/en-gb/windows/hardware/printer/troubleshooting-offline-printer-problems-in-windows?nochrome=true"
+    },
+    "queue": {
+      "title": "Microsoft: View a printer's print queue in Windows",
+      "url": "https://support.microsoft.com/en-au/windows/hardware/printer/view-a-printer-s-print-queue-in-windows"
+    },
+    "officeprint": {
+      "title": "Microsoft: Troubleshoot printing problems in Microsoft 365 apps",
+      "url": "https://support.microsoft.com/en-gb/office/troubleshoot-printing-problems-in-microsoft-365-apps?nochrome=true"
+    },
+    "lockdown": {
+      "title": "Respondus: LockDown Browser student experience",
+      "url": "https://support.respondus.com/hc/en-us/articles/4409607360539-LockDown-Browser-The-Student-Experience"
+    },
+    "requirements": {
+      "title": "Respondus: LockDown Browser installation requirements",
+      "url": "https://support.respondus.com/hc/en-us/articles/4409607170459-What-are-the-computer-requirements-for-installations-of-Respondus-LockDown-Browser"
+    },
+    "quiz": {
+      "title": "Respondus: Canvas Course (OK), Exam (Unknown)",
+      "url": "https://support.respondus.com/hc/en-us/articles/4409607317659-Canvas-Course-OK-Exam-Unknown"
+    },
+    "canvas": {
+      "title": "UNC Charlotte Canvas Resources",
+      "url": "https://canvas.charlotte.edu/"
+    },
+    "canvasguide": {
+      "title": "Instructure: Clear browser cache and cookies",
+      "url": "https://community.instructure.com/en/en/kb/articles/662720-how-do-i-clear-my-browser-cache-and-cookies"
+    },
+    "account": {
+      "title": "UNC Charlotte: Password and Account Management",
+      "url": "https://ninernet.charlotte.edu/"
+    },
+    "activation": {
+      "title": "UNC Charlotte OneIT: Get and activate your NinerNET account",
+      "url": "https://services.help.charlotte.edu/TDClient/33/Portal/KB/Article/536/How-Do-I-Get-and-Activate-My-NinerNET-Account"
+    },
+    "duo": {
+      "title": "Cisco Duo: Universal Prompt",
+      "url": "https://guide.duo.com/universal-prompt"
+    },
+    "duocommon": {
+      "title": "Cisco Duo: Common issues",
+      "url": "https://guide.duo.com/common-issues/"
+    },
+    "phish": {
+      "title": "UNC Charlotte OneIT: Recognize and report phishing",
+      "url": "https://oneit.charlotte.edu/wp-content/uploads/sites/11/2025/07/2023.08.31_security-all-phishing-graphic-reportspam.pdf#page=1"
+    },
+    "macapp": {
+      "title": "Apple: If an app freezes or quits unexpectedly on Mac",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchlp2579/mac"
+    },
+    "maccamera": {
+      "title": "Apple: Control access to the camera on Mac",
+      "url": "https://support.apple.com/en-lk/guide/mac-help/mchlf6d108da/mac"
+    },
+    "winaudio": {
+      "title": "Microsoft: Audio stops working after a Windows update",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/audio/fix-audio-stops-working-after-a-windows-update-in-windows"
+    },
+    "extron": {
+      "title": "Extron DTP T UWP 4K D guide (model-specific reference)",
+      "url": "https://media.extron.com/public/download/files/userman/dtp_t_uwp_4k_d_series_68-3157-01_C.pdf#page=32"
+    },
+    "crestron": {
+      "title": "Crestron touch-screen troubleshooting (model-specific reference)",
+      "url": "https://docs.crestron.com/en-us/8918/Content/Topics/Product-Manual/Troubleshooting.htm"
+    }
+  },
+  "articles": [
+    {
+      "id": "projector-blank",
+      "title": "Projector shows no image",
+      "category": "Classroom Technology",
+      "operating_systems": [
+        "Windows",
+        "macOS"
+      ],
+      "sources": [
+        "room",
+        "display",
+        "macdisplay"
+      ],
+      "keywords": [
+        "projector no signal",
+        "projector not working",
+        "blank projector",
+        "projector not displaying",
+        "projector"
+      ],
+      "symptoms": [
+        "Presentation screen stays blank"
+      ],
+      "steps": [
+        "Use the labeled room controls to select the connected source.",
+        "Reseat only the accessible cable at your device.",
+        "On Windows use Win+P to choose Duplicate. On macOS check whether the projector appears in Displays."
+      ],
+      "follow_up_questions": [
+        "Does the projector show a No Signal message or stay completely dark?"
+      ],
+      "escalation_criteria": "Escalate if multiple known-good sources produce no image.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "projector-flicker",
+      "title": "Projector image flickers",
+      "category": "Classroom Technology",
+      "operating_systems": [
+        "Windows",
+        "macOS"
+      ],
+      "sources": [
+        "room",
+        "display",
+        "macdisplay"
+      ],
+      "keywords": [
+        "projector flickering",
+        "projector flickers",
+        "projector flashing"
+      ],
+      "symptoms": [
+        "Projected image blinks or cuts out"
+      ],
+      "steps": [
+        "Check whether the laptop screen remains steady.",
+        "Reseat the accessible presentation cable and test a known-good cable if available.",
+        "Check whether the flicker occurs with another source using the normal room controls."
+      ],
+      "follow_up_questions": [
+        "Does the flicker happen with the room computer too?"
+      ],
+      "escalation_criteria": "Escalate recurring flicker on multiple sources.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "hdmi-signal",
+      "title": "HDMI input shows No Signal",
+      "category": "Classroom Technology",
+      "operating_systems": [
+        "Windows",
+        "macOS"
+      ],
+      "sources": [
+        "display",
+        "macdisplay",
+        "extron"
+      ],
+      "keywords": [
+        "hdmi no signal",
+        "hdmi connection",
+        "hdmi black screen",
+        "hdmi"
+      ],
+      "symptoms": [
+        "Display does not receive a signal from an HDMI source"
+      ],
+      "steps": [
+        "Select the input that matches the labeled HDMI connection.",
+        "Reconnect the HDMI ends you can safely reach and try another compatible cable if available.",
+        "Check whether the computer detects an external display."
+      ],
+      "follow_up_questions": [
+        "Are you connecting directly or through an adapter?"
+      ],
+      "escalation_criteria": "Escalate an inaccessible or damaged classroom connector.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "usb-video",
+      "title": "USB-C adapter does not send video",
+      "category": "Hardware",
+      "operating_systems": [
+        "Windows",
+        "macOS"
+      ],
+      "sources": [
+        "usb",
+        "macdisplay"
+      ],
+      "keywords": [
+        "usb-c video",
+        "usbc hdmi",
+        "usb c display adapter",
+        "usb-c connectivity"
+      ],
+      "symptoms": [
+        "USB-C may charge but does not send a picture"
+      ],
+      "steps": [
+        "Check whether your port, cable and adapter support video; charging alone does not establish that.",
+        "Try a compatible video adapter directly on the computer.",
+        "Check whether the external display appears in the operating system."
+      ],
+      "follow_up_questions": [
+        "Does the adapter work with another video-capable port?"
+      ],
+      "escalation_criteria": "Escalate if a supported combination never detects a known-good display.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "dock-missing",
+      "title": "USB-C docking station is not detected",
+      "category": "Hardware",
+      "operating_systems": [
+        "Windows",
+        "macOS"
+      ],
+      "sources": [
+        "usb",
+        "display"
+      ],
+      "keywords": [
+        "usb-c docking station not detected",
+        "docking station",
+        "usb c dock",
+        "dock not recognized"
+      ],
+      "symptoms": [
+        "Displays and accessories connected to a dock are missing"
+      ],
+      "steps": [
+        "Check the dock power indicator and reseat its upstream cable at the computer.",
+        "Connect one affected accessory directly to the computer to isolate the dock.",
+        "If practical, test with a known-good compatible dock cable."
+      ],
+      "follow_up_questions": [
+        "Are all dock accessories missing or just the display?"
+      ],
+      "escalation_criteria": "Escalate if a powered dock fails with a compatible cable and device.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "dock-power",
+      "title": "Laptop does not charge through its dock",
+      "category": "Hardware",
+      "operating_systems": [
+        "Windows",
+        "macOS"
+      ],
+      "sources": [
+        "usb"
+      ],
+      "keywords": [
+        "dock not charging",
+        "docking station no charge",
+        "usb c slow charger"
+      ],
+      "symptoms": [
+        "Dock data works but charging is slow or absent"
+      ],
+      "steps": [
+        "Confirm that the dock uses the power adapter provided for it.",
+        "Check whether the laptop charges from its usual charger.",
+        "Leave the laptop on its supported charger while IT checks dock power compatibility."
+      ],
+      "follow_up_questions": [
+        "Does the normal charger work without the dock?"
+      ],
+      "escalation_criteria": "Escalate heat, damage or failure with the normal charger.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "monitor-detect",
+      "title": "External monitor is not detected",
+      "category": "Hardware",
+      "operating_systems": [
+        "Windows",
+        "macOS"
+      ],
+      "sources": [
+        "display",
+        "macdisplay"
+      ],
+      "keywords": [
+        "external monitor not detected",
+        "second monitor",
+        "external monitor",
+        "monitor black"
+      ],
+      "symptoms": [
+        "Monitor missing from display settings"
+      ],
+      "steps": [
+        "Check monitor power and the selected input.",
+        "Test one display directly without the dock.",
+        "On Windows check Display settings and Win+P. On macOS check System Settings > Displays."
+      ],
+      "follow_up_questions": [
+        "Does a directly connected monitor appear in Displays?"
+      ],
+      "escalation_criteria": "Escalate if a known-good monitor and cable fail directly.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "monitor-extend",
+      "title": "Mirror or extend the presentation display",
+      "category": "Hardware",
+      "operating_systems": [
+        "Windows",
+        "macOS"
+      ],
+      "sources": [
+        "display",
+        "macdisplay"
+      ],
+      "keywords": [
+        "extend display",
+        "duplicate screen",
+        "mirror monitor",
+        "wrong screen"
+      ],
+      "symptoms": [
+        "Screen shows a different desktop than intended"
+      ],
+      "steps": [
+        "On Windows choose Duplicate or Extend from Win+P.",
+        "On macOS open Displays and choose how the external display is used.",
+        "Open a harmless test window and check which screen the audience can see."
+      ],
+      "follow_up_questions": [
+        "Do you want the audience to see the same screen or a separate presentation?"
+      ],
+      "escalation_criteria": "Escalate if the external screen is missing from settings.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "monitor-resolution",
+      "title": "External display looks blurry or cropped",
+      "category": "Hardware",
+      "operating_systems": [
+        "Windows",
+        "macOS"
+      ],
+      "sources": [
+        "display",
+        "macdisplay"
+      ],
+      "keywords": [
+        "monitor blurry",
+        "external display low resolution",
+        "screen cropped"
+      ],
+      "symptoms": [
+        "Connected display has the wrong size or sharpness"
+      ],
+      "steps": [
+        "Choose the recommended or default resolution in display settings.",
+        "Try a direct connection if a dock limits the display mode.",
+        "Compare with one external display attached rather than several."
+      ],
+      "follow_up_questions": [
+        "Is the problem visible on the external screen only?"
+      ],
+      "escalation_criteria": "Escalate if the supported resolution remains unavailable.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "doccam",
+      "title": "Document camera has no image",
+      "category": "Classroom Technology",
+      "operating_systems": [
+        "Windows",
+        "macOS",
+        "Room equipment"
+      ],
+      "sources": [
+        "room",
+        "zoom"
+      ],
+      "keywords": [
+        "document camera",
+        "doc cam",
+        "document cam",
+        "visualizer"
+      ],
+      "symptoms": [
+        "Document camera view does not appear"
+      ],
+      "steps": [
+        "Using normal room controls, choose the labeled document-camera input if available.",
+        "Check that the document is visible and the camera lens is unobstructed.",
+        "If using a meeting app, check whether the camera is offered as a selectable video device."
+      ],
+      "follow_up_questions": [
+        "Can you see the document camera locally or is it missing only in the meeting?"
+      ],
+      "escalation_criteria": "Escalate if the room camera does not respond to normal controls.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "webcam",
+      "title": "External webcam is missing or black",
+      "category": "Hardware",
+      "operating_systems": [
+        "Windows",
+        "macOS"
+      ],
+      "sources": [
+        "zoom",
+        "teamscam",
+        "maccamera"
+      ],
+      "keywords": [
+        "external webcam",
+        "external camera",
+        "external cam",
+        "webcam not detected",
+        "webcam",
+        "camera not working",
+        "camera doesnt work",
+        "camera"
+      ],
+      "symptoms": [
+        "External or built-in camera shows no preview"
+      ],
+      "steps": [
+        "Open the physical privacy shutter or remove its cover if present.",
+        "Plug an external webcam directly into the computer and close other apps using it.",
+        "Choose the camera in your app. On Windows check Privacy & security > Camera; on macOS check Privacy & Security > Camera."
+      ],
+      "follow_up_questions": [
+        "Which app are you using for video?"
+      ],
+      "escalation_criteria": "Escalate if the camera is absent from multiple applications after reconnecting.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "zoom-camera",
+      "title": "External camera not working during Zoom meeting",
+      "category": "Classroom Technology",
+      "operating_systems": [
+        "Windows",
+        "macOS"
+      ],
+      "sources": [
+        "zoom",
+        "zoomlaptop"
+      ],
+      "keywords": [
+        "zoom external camera",
+        "zoom camera",
+        "zoom video",
+        "zoom black video",
+        "camera zoom"
+      ],
+      "symptoms": [
+        "Zoom cannot find the camera or shows a black preview"
+      ],
+      "steps": [
+        "Reconnect the external webcam directly and check its privacy shutter.",
+        "In Zoom video settings select the external camera by name, then check the preview.",
+        "Close other apps using the camera. On Windows check Privacy & security > Camera; on macOS check Privacy & Security > Camera."
+      ],
+      "follow_up_questions": [
+        "Can you see a preview when you select the external camera by name?"
+      ],
+      "escalation_criteria": "Escalate if Zoom and another camera app both fail to detect it.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "zoom-mic",
+      "title": "Zoom microphone is silent",
+      "category": "Email and Collaboration",
+      "operating_systems": [
+        "Windows",
+        "macOS"
+      ],
+      "sources": [
+        "zoomlaptop",
+        "mic"
+      ],
+      "keywords": [
+        "zoom microphone",
+        "zoom mic",
+        "zoom cannot hear me",
+        "zoom mute"
+      ],
+      "symptoms": [
+        "Meeting participants cannot hear you"
+      ],
+      "steps": [
+        "Confirm you joined meeting audio and are unmuted.",
+        "Pick the intended microphone in Zoom Audio settings and run a short input test.",
+        "Check Windows or macOS microphone permissions for Zoom if the input meter stays still."
+      ],
+      "follow_up_questions": [
+        "Does the microphone meter move in Zoom?"
+      ],
+      "escalation_criteria": "Escalate if the input meter stays silent in more than one app.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "zoom-echo",
+      "title": "Zoom meeting audio echoes",
+      "category": "Email and Collaboration",
+      "operating_systems": [
+        "Windows",
+        "macOS"
+      ],
+      "sources": [
+        "zoomaudio"
+      ],
+      "keywords": [
+        "zoom echo",
+        "meeting audio echo",
+        "zoom feedback"
+      ],
+      "symptoms": [
+        "Participants hear delayed repetitions or feedback"
+      ],
+      "steps": [
+        "Disconnect meeting audio on extra devices in the same room.",
+        "Use one room audio system or headphones.",
+        "Ask whether the echo stops after one device is isolated."
+      ],
+      "follow_up_questions": [
+        "Are multiple devices joined to meeting audio in the same room?"
+      ],
+      "escalation_criteria": "Escalate persistent echo on a room system.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "teams-camera",
+      "title": "Teams cannot use the camera",
+      "category": "Email and Collaboration",
+      "operating_systems": [
+        "Windows",
+        "macOS"
+      ],
+      "sources": [
+        "teamscam"
+      ],
+      "keywords": [
+        "teams camera",
+        "teams video",
+        "teams black video"
+      ],
+      "symptoms": [
+        "Teams camera preview is missing"
+      ],
+      "steps": [
+        "Close other programs that may be using the camera.",
+        "Select the intended camera in Teams device settings.",
+        "Try the Teams test call on the desktop app where available."
+      ],
+      "follow_up_questions": [
+        "Can another application display the camera preview?"
+      ],
+      "escalation_criteria": "Escalate if Teams alone fails after checking its device and permissions.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "teams-mic",
+      "title": "Teams microphone is muted or missing",
+      "category": "Email and Collaboration",
+      "operating_systems": [
+        "Windows",
+        "macOS"
+      ],
+      "sources": [
+        "teams",
+        "mic"
+      ],
+      "keywords": [
+        "teams microphone",
+        "teams mic",
+        "teams cannot hear me"
+      ],
+      "symptoms": [
+        "Teams participants cannot hear you"
+      ],
+      "steps": [
+        "Check the headset mute control and the Teams meeting mute state.",
+        "Choose the matching microphone in Teams Settings > Devices.",
+        "Try a test call if the desktop app offers one."
+      ],
+      "follow_up_questions": [
+        "Does the microphone work outside Teams?"
+      ],
+      "escalation_criteria": "Escalate if the selected microphone fails a test call and other apps.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "teams-output",
+      "title": "Teams audio comes from the wrong speaker",
+      "category": "Email and Collaboration",
+      "operating_systems": [
+        "Windows",
+        "macOS"
+      ],
+      "sources": [
+        "teams"
+      ],
+      "keywords": [
+        "teams speaker",
+        "teams no sound",
+        "teams audio output"
+      ],
+      "symptoms": [
+        "You cannot hear a Teams meeting or sound uses the wrong device"
+      ],
+      "steps": [
+        "Choose your headset or room speaker in Teams device settings.",
+        "Compare the selected speaker with the system output.",
+        "Use a short test call and check the device volume."
+      ],
+      "follow_up_questions": [
+        "Can you hear audio outside Teams through that speaker?"
+      ],
+      "escalation_criteria": "Escalate if the speaker works outside Teams but fails its test call.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "room-speakers",
+      "title": "Classroom speakers are silent",
+      "category": "Classroom Technology",
+      "operating_systems": [
+        "Room equipment",
+        "Windows",
+        "macOS"
+      ],
+      "sources": [
+        "room",
+        "teams"
+      ],
+      "keywords": [
+        "classroom speakers",
+        "room speakers",
+        "classroom no sound",
+        "room audio silent"
+      ],
+      "symptoms": [
+        "Projected video is visible but the room has no sound"
+      ],
+      "steps": [
+        "Check mute and normal volume controls on your source and the labeled room panel.",
+        "Select the room output on the source if available.",
+        "Test with a short audio clip at a low volume."
+      ],
+      "follow_up_questions": [
+        "Is the room silent with both the room computer and your device?"
+      ],
+      "escalation_criteria": "Escalate if multiple sources are silent.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "room-mic",
+      "title": "Classroom microphone has no sound",
+      "category": "Classroom Technology",
+      "operating_systems": [
+        "Room equipment"
+      ],
+      "sources": [
+        "room",
+        "mic"
+      ],
+      "keywords": [
+        "classroom microphone",
+        "classroom mic",
+        "podium microphone",
+        "wireless lavalier",
+        "lecture mic"
+      ],
+      "symptoms": [
+        "Lecture mic is silent or intermittent"
+      ],
+      "steps": [
+        "Check the accessible mute and power indicators on the microphone.",
+        "Check normal room volume controls using a short spoken test.",
+        "If a recording is the only thing affected, check which input the recording app is using."
+      ],
+      "follow_up_questions": [
+        "Can people in the room hear the microphone, or is only the recording silent?"
+      ],
+      "escalation_criteria": "Escalate faults with installed receivers or microphones that stay silent.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "podium-panel",
+      "title": "Podium touch panel does not respond",
+      "category": "Classroom Technology",
+      "operating_systems": [
+        "Room equipment"
+      ],
+      "sources": [
+        "room",
+        "crestron"
+      ],
+      "keywords": [
+        "podium touch panel",
+        "podium controls",
+        "touch panel",
+        "podium"
+      ],
+      "symptoms": [
+        "Room control panel remains blank or will not switch sources"
+      ],
+      "steps": [
+        "Use the normal labeled wake or start control once.",
+        "Record whether the screen lights and which user control did not respond.",
+        "Use another available teaching source if appropriate and contact classroom support."
+      ],
+      "follow_up_questions": [
+        "Is the panel blank, or does one specific button fail?"
+      ],
+      "escalation_criteria": "Escalate a blank panel or source controls that do not respond; leave installed equipment in place.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "classroom-pc",
+      "title": "Classroom computer does not start or display",
+      "category": "Classroom Technology",
+      "operating_systems": [
+        "Windows",
+        "Room equipment"
+      ],
+      "sources": [
+        "room",
+        "display"
+      ],
+      "keywords": [
+        "classroom computer",
+        "podium pc",
+        "lectern computer",
+        "classroom pc"
+      ],
+      "symptoms": [
+        "Room computer display appears blank or the machine is unresponsive"
+      ],
+      "steps": [
+        "Check whether the monitor is awake and whether the room computer is the selected source.",
+        "Check the visible power indicator without opening the cabinet.",
+        "Use the normal restart menu only if the system responds and work is saved."
+      ],
+      "follow_up_questions": [
+        "Is the local podium display blank as well as the projector?"
+      ],
+      "escalation_criteria": "Escalate absent power, persistent boot errors or a locked-up shared device.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "browser-camera",
+      "title": "Browser site cannot access camera or microphone",
+      "category": "Email and Collaboration",
+      "operating_systems": [
+        "Windows",
+        "macOS",
+        "ChromeOS"
+      ],
+      "sources": [
+        "chrome"
+      ],
+      "keywords": [
+        "chrome camera",
+        "browser camera permission",
+        "website microphone",
+        "camera blocked in browser"
+      ],
+      "symptoms": [
+        "A webpage shows a blocked camera or microphone"
+      ],
+      "steps": [
+        "Check site permissions for the trusted meeting site in Chrome.",
+        "Select the intended device and reload the meeting page if safe.",
+        "If the browser reports an administrator restriction, capture the message for IT."
+      ],
+      "follow_up_questions": [
+        "Does the device work in a desktop app outside the browser?"
+      ],
+      "escalation_criteria": "Escalate managed restrictions or unavailable devices.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "wifi-drop",
+      "title": "Wi-Fi keeps disconnecting",
+      "category": "Network",
+      "operating_systems": [
+        "Windows",
+        "macOS"
+      ],
+      "sources": [
+        "wifi",
+        "macwifi"
+      ],
+      "keywords": [
+        "wifi keeps disconnecting",
+        "wi-fi drops",
+        "wireless disconnects",
+        "wifi disconnect",
+        "wifi"
+      ],
+      "symptoms": [
+        "Connection repeatedly drops after joining"
+      ],
+      "steps": [
+        "Confirm the selected network and note when the drops happen.",
+        "Check whether another nearby device is affected.",
+        "On Windows check Wi-Fi status in Settings; on macOS check Wi-Fi in the menu bar and reconnect once."
+      ],
+      "follow_up_questions": [
+        "Does it happen on one device or on several nearby devices?"
+      ],
+      "escalation_criteria": "Escalate repeated drops affecting multiple devices or rooms.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "eduroam",
+      "title": "Cannot join eduroam",
+      "category": "Network",
+      "operating_systems": [
+        "Windows",
+        "macOS",
+        "iOS",
+        "Android"
+      ],
+      "sources": [
+        "eduroam"
+      ],
+      "keywords": [
+        "eduroam",
+        "eduroam certificate",
+        "eduroam login",
+        "configure eduroam"
+      ],
+      "symptoms": [
+        "Campus wireless rejects credentials or shows a certificate prompt"
+      ],
+      "steps": [
+        "Start from the official OneIT eduroam instructions.",
+        "Verify the network name and follow the university's documented setup.",
+        "Stop on an unexpected certificate prompt and ask OneIT to confirm it."
+      ],
+      "follow_up_questions": [
+        "Do you see a certificate warning or a sign-in error?"
+      ],
+      "escalation_criteria": "Escalate unexpected certificates or repeated rejection after documented setup.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "wifi-no-internet",
+      "title": "Wi-Fi connects but websites do not load",
+      "category": "Network",
+      "operating_systems": [
+        "Windows",
+        "macOS"
+      ],
+      "sources": [
+        "wifi",
+        "macwifi"
+      ],
+      "keywords": [
+        "wifi connected no internet",
+        "internet not available",
+        "internet connectivity",
+        "connected but no internet"
+      ],
+      "symptoms": [
+        "Wi-Fi reports connected but websites time out"
+      ],
+      "steps": [
+        "Try two unrelated trusted sites to separate a site problem from a connection problem.",
+        "Check if another device on the same network can reach them.",
+        "Reconnect to the known network once and record any diagnostic message."
+      ],
+      "follow_up_questions": [
+        "Do multiple trusted websites fail or only one service?"
+      ],
+      "escalation_criteria": "Escalate if several devices on the same network cannot reach multiple sites.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "ethernet",
+      "title": "Wired Ethernet connection does not work",
+      "category": "Network",
+      "operating_systems": [
+        "Windows",
+        "macOS"
+      ],
+      "sources": [
+        "windows",
+        "macwifi"
+      ],
+      "keywords": [
+        "ethernet",
+        "wired ethernet",
+        "wired network",
+        "network jack",
+        "lan cable"
+      ],
+      "symptoms": [
+        "Device reports that the wired link is disconnected"
+      ],
+      "steps": [
+        "Reseat the reachable Ethernet cable at your device.",
+        "If you are permitted, test with a known-good cable rather than changing any wall equipment.",
+        "Check the Ethernet status in your system network settings."
+      ],
+      "follow_up_questions": [
+        "Is the link disconnected or connected without internet access?"
+      ],
+      "escalation_criteria": "Escalate a damaged jack or no link with a known-good cable.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "vpn-connect",
+      "title": "UNC Charlotte VPN will not connect",
+      "category": "Network",
+      "operating_systems": [
+        "Windows",
+        "macOS"
+      ],
+      "sources": [
+        "vpn"
+      ],
+      "keywords": [
+        "vpn",
+        "vpn won't connect",
+        "vpn authentication",
+        "secure client"
+      ],
+      "symptoms": [
+        "VPN client cannot establish a campus connection"
+      ],
+      "steps": [
+        "Confirm that regular internet works before opening the VPN.",
+        "Compare the installed client with the OneIT connection instructions.",
+        "Capture the exact VPN message without credentials or codes."
+      ],
+      "follow_up_questions": [
+        "Does the client fail before sign-in or after the authentication prompt?"
+      ],
+      "escalation_criteria": "Escalate repeated failures after following the official client setup.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "vpn-resource",
+      "title": "VPN connects but campus resource is unavailable",
+      "category": "Network",
+      "operating_systems": [
+        "Windows",
+        "macOS"
+      ],
+      "sources": [
+        "vpn"
+      ],
+      "keywords": [
+        "vpn connected but cannot access",
+        "vpn resource unreachable",
+        "vpn connected no access"
+      ],
+      "symptoms": [
+        "VPN says connected but a campus resource does not open"
+      ],
+      "steps": [
+        "Verify the VPN client still reports connected.",
+        "Open the resource from its official campus link.",
+        "Check whether another authorized campus resource loads."
+      ],
+      "follow_up_questions": [
+        "Is one authorized campus resource failing or several?"
+      ],
+      "escalation_criteria": "Escalate if the VPN remains connected but the authorized service is inaccessible.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "internet-slow",
+      "title": "Internet is slow",
+      "category": "Network",
+      "operating_systems": [
+        "Windows",
+        "macOS"
+      ],
+      "sources": [
+        "wifi",
+        "macwifi"
+      ],
+      "keywords": [
+        "slow internet",
+        "wifi slow",
+        "high latency",
+        "internet sluggish"
+      ],
+      "symptoms": [
+        "Several sites or calls load slowly"
+      ],
+      "steps": [
+        "Compare two unrelated sites or services and note the time.",
+        "If appropriate, compare another device nearby on the same network.",
+        "Record whether the slowdown only occurs in one building or room."
+      ],
+      "follow_up_questions": [
+        "Is the slowdown limited to one application?"
+      ],
+      "escalation_criteria": "Escalate repeated slowdowns on multiple devices or services.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "printer-offline",
+      "title": "Printer is listed as offline",
+      "category": "Printing and Scanning",
+      "operating_systems": [
+        "Windows"
+      ],
+      "sources": [
+        "printer"
+      ],
+      "keywords": [
+        "printer offline",
+        "printer unavailable",
+        "printer not connected",
+        "printer"
+      ],
+      "symptoms": [
+        "The configured printer is offline"
+      ],
+      "steps": [
+        "Check the printer display for a visible problem if you can reach it safely.",
+        "Confirm that your selected printer matches the room and queue label.",
+        "Check that you are connected to the network used by the printer."
+      ],
+      "follow_up_questions": [
+        "What printer or queue name shows offline?"
+      ],
+      "escalation_criteria": "Escalate if the shared printer remains offline or multiple users see it.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "print-stuck",
+      "title": "Print jobs are stuck or will not release",
+      "category": "Printing and Scanning",
+      "operating_systems": [
+        "Windows"
+      ],
+      "sources": [
+        "queue",
+        "printer"
+      ],
+      "keywords": [
+        "print queue",
+        "printer does not release print jobs",
+        "stuck print jobs",
+        "held print job",
+        "print job"
+      ],
+      "symptoms": [
+        "Job remains pending or held"
+      ],
+      "steps": [
+        "Open the intended printer queue and check your job status.",
+        "Cancel only your own stuck test job if appropriate and retry one short document.",
+        "Check whether the printer display shows a hold or paper message."
+      ],
+      "follow_up_questions": [
+        "Is the job pending, paused, or waiting at a release screen?"
+      ],
+      "escalation_criteria": "Escalate when jobs from multiple users are stuck in the same queue.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "print-app",
+      "title": "Only one document or Office app fails to print",
+      "category": "Printing and Scanning",
+      "operating_systems": [
+        "Windows"
+      ],
+      "sources": [
+        "officeprint"
+      ],
+      "keywords": [
+        "word wont print",
+        "excel printing",
+        "office document print",
+        "one file won't print"
+      ],
+      "symptoms": [
+        "Most documents print but one file or app fails"
+      ],
+      "steps": [
+        "Print a short, non-sensitive test document from another app.",
+        "If possible, try a new blank document in the same app.",
+        "Note whether only the original document fails."
+      ],
+      "follow_up_questions": [
+        "Can the same printer print a new document from another app?"
+      ],
+      "escalation_criteria": "Escalate when the app consistently fails across documents.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "lockdown-start",
+      "title": "LockDown Browser fails to open",
+      "category": "Software",
+      "operating_systems": [
+        "Windows",
+        "macOS",
+        "ChromeOS",
+        "iPadOS"
+      ],
+      "sources": [
+        "lockdown",
+        "requirements"
+      ],
+      "keywords": [
+        "lockdown browser fails to open",
+        "lockdown browser",
+        "respondus will not start",
+        "respondus"
+      ],
+      "symptoms": [
+        "Exam browser does not launch"
+      ],
+      "steps": [
+        "Use the institution or course's official exam-browser instructions.",
+        "Check your device against Respondus system requirements.",
+        "If you are not in an active exam, record any start-up error and use an instructor-provided practice quiz if available."
+      ],
+      "follow_up_questions": [
+        "What exact error appears before the exam opens?"
+      ],
+      "escalation_criteria": "Escalate promptly to the instructor and IT if an exam is blocked.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "lockdown-quiz",
+      "title": "Canvas quiz status is unknown in LockDown Browser",
+      "category": "Software",
+      "operating_systems": [
+        "Windows",
+        "macOS"
+      ],
+      "sources": [
+        "quiz",
+        "lockdown"
+      ],
+      "keywords": [
+        "exam unknown",
+        "course ok exam unknown",
+        "lockdown quiz launch"
+      ],
+      "symptoms": [
+        "Respondus cannot detect the Canvas exam settings"
+      ],
+      "steps": [
+        "Open the correct course and wait for the quiz page to finish loading.",
+        "Use the launch method shown in the course instructions.",
+        "Record the quiz and error text without sharing exam content."
+      ],
+      "follow_up_questions": [
+        "Does the error say Course OK and Exam Unknown?"
+      ],
+      "escalation_criteria": "Escalate to the instructor if the official quiz launch continues to fail.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "lockdown-install",
+      "title": "Check whether a device supports LockDown Browser",
+      "category": "Software",
+      "operating_systems": [
+        "Windows",
+        "macOS",
+        "ChromeOS",
+        "iPadOS"
+      ],
+      "sources": [
+        "requirements"
+      ],
+      "keywords": [
+        "lockdown system requirements",
+        "respondus install",
+        "lockdown install",
+        "exam browser compatibility"
+      ],
+      "symptoms": [
+        "Installer reports unsupported system or device"
+      ],
+      "steps": [
+        "Compare the device and OS to the Respondus requirements page.",
+        "Use only the institution-specific install link from your course or campus support.",
+        "Ask the instructor about an alternate device if your platform is unsupported."
+      ],
+      "follow_up_questions": [
+        "Which operating system and device are you trying to use?"
+      ],
+      "escalation_criteria": "Escalate for managed-device setup or any active exam deadline.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "canvas-login",
+      "title": "Cannot log into Canvas",
+      "category": "Account",
+      "operating_systems": [
+        "Windows",
+        "macOS",
+        "iOS",
+        "Android"
+      ],
+      "sources": [
+        "canvas",
+        "account"
+      ],
+      "keywords": [
+        "canvas login",
+        "cannot log into canvas",
+        "canvas access",
+        "canvas sign in",
+        "canvas"
+      ],
+      "symptoms": [
+        "Canvas redirects to sign-in or rejects access"
+      ],
+      "steps": [
+        "Open Canvas through the official UNC Charlotte Canvas resources page.",
+        "Check whether another campus service accepts your university account.",
+        "If university sign-in fails everywhere, open the official NinerNET account tools."
+      ],
+      "follow_up_questions": [
+        "Does university sign-in fail outside Canvas too?"
+      ],
+      "escalation_criteria": "Escalate if only Canvas remains inaccessible after sign-in succeeds elsewhere.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "canvas-browser",
+      "title": "Canvas page does not load correctly",
+      "category": "Software",
+      "operating_systems": [
+        "Windows",
+        "macOS",
+        "ChromeOS"
+      ],
+      "sources": [
+        "canvasguide",
+        "canvas"
+      ],
+      "keywords": [
+        "canvas page blank",
+        "canvas load error",
+        "canvas browser",
+        "canvas page wont load"
+      ],
+      "symptoms": [
+        "Canvas course page is blank or partly loaded"
+      ],
+      "steps": [
+        "Check whether the Canvas dashboard loads.",
+        "Compare a different supported browser if available.",
+        "If one course page alone fails, record its title and the error for support."
+      ],
+      "follow_up_questions": [
+        "Does the dashboard load and only one course page fail?"
+      ],
+      "escalation_criteria": "Escalate repeated errors across supported browsers.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "password-reset",
+      "title": "Reset a forgotten NinerNET password",
+      "category": "Account",
+      "operating_systems": [
+        "Any"
+      ],
+      "sources": [
+        "account"
+      ],
+      "keywords": [
+        "password reset",
+        "forgot password",
+        "forgot my password",
+        "reset my password",
+        "ninernet password"
+      ],
+      "symptoms": [
+        "User cannot remember their campus password"
+      ],
+      "steps": [
+        "Open the university's official NinerNET account management page.",
+        "Use the recovery option and follow the site's identity verification directions.",
+        "Sign in through the original official service after completing recovery."
+      ],
+      "follow_up_questions": [
+        "Can you reach the official recovery page?"
+      ],
+      "escalation_criteria": "Escalate if identity verification cannot be completed.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "account-lock",
+      "title": "University account is locked",
+      "category": "Account",
+      "operating_systems": [
+        "Any"
+      ],
+      "sources": [
+        "account"
+      ],
+      "keywords": [
+        "account locked",
+        "account lockout",
+        "locked out",
+        "too many login attempts"
+      ],
+      "symptoms": [
+        "Campus account rejects sign-ins after attempts"
+      ],
+      "steps": [
+        "Stop retrying the same login.",
+        "Open the official NinerNET account tools or contact OneIT for recovery.",
+        "If an unexpected MFA prompt accompanied the lockout, deny it and tell support."
+      ],
+      "follow_up_questions": [
+        "Did the lockout follow your own login attempts?"
+      ],
+      "escalation_criteria": "Escalate a lockout you did not cause or a recovery failure.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "account-activate",
+      "title": "Activate a new NinerNET account",
+      "category": "Account",
+      "operating_systems": [
+        "Any"
+      ],
+      "sources": [
+        "activation",
+        "account"
+      ],
+      "keywords": [
+        "activate ninernet",
+        "new ninernet",
+        "account activation"
+      ],
+      "symptoms": [
+        "New university account is not ready for sign-in"
+      ],
+      "steps": [
+        "Follow the OneIT NinerNET activation instructions.",
+        "Complete only the identity checks on official university pages.",
+        "After activation, test with one official campus service."
+      ],
+      "follow_up_questions": [
+        "Have you already completed the initial activation step?"
+      ],
+      "escalation_criteria": "Escalate when activation is unavailable or rejected.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "duo-no-push",
+      "title": "Duo Push does not arrive",
+      "category": "Account",
+      "operating_systems": [
+        "iOS",
+        "Android"
+      ],
+      "sources": [
+        "duocommon",
+        "duo"
+      ],
+      "keywords": [
+        "duo push not received",
+        "duo no notification",
+        "duo mfa",
+        "duo push",
+        "duo"
+      ],
+      "symptoms": [
+        "Push notification does not reach the registered phone"
+      ],
+      "steps": [
+        "Open Duo Mobile and confirm the phone has an internet connection.",
+        "Verify that the official prompt names your intended registered device.",
+        "Use another enrolled method if offered by the official prompt."
+      ],
+      "follow_up_questions": [
+        "Can you open Duo Mobile on the device registered for this account?"
+      ],
+      "escalation_criteria": "Escalate if no registered method is available.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "duo-new-phone",
+      "title": "Duo on a replacement phone",
+      "category": "Account",
+      "operating_systems": [
+        "iOS",
+        "Android"
+      ],
+      "sources": [
+        "duocommon",
+        "duo"
+      ],
+      "keywords": [
+        "duo new phone",
+        "replace phone duo",
+        "duo reactivation",
+        "lost phone duo"
+      ],
+      "symptoms": [
+        "Duo activation stayed with the previous device"
+      ],
+      "steps": [
+        "Start from a known official sign-in page.",
+        "Use the Duo device management option if your organization exposes it and you can verify your identity.",
+        "Contact support if the old phone was your only enrolled device."
+      ],
+      "follow_up_questions": [
+        "Do you still have access to another enrolled factor?"
+      ],
+      "escalation_criteria": "Escalate a lost sole factor so support can handle identity verification.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "duo-surprise",
+      "title": "Unexpected Duo MFA request",
+      "category": "Security",
+      "operating_systems": [
+        "Any"
+      ],
+      "sources": [
+        "duo",
+        "phish"
+      ],
+      "keywords": [
+        "suspicious duo mfa requests",
+        "unexpected mfa",
+        "unexpected duo",
+        "unrequested push",
+        "suspicious mfa",
+        "duo fraud"
+      ],
+      "symptoms": [
+        "Approval prompt appears without a sign-in you initiated"
+      ],
+      "steps": [
+        "Deny the unexpected prompt and use the fraud-report option if offered.",
+        "Reach OneIT through its official support channels and report when it occurred.",
+        "Use official account recovery guidance if you approved a prompt or entered credentials unexpectedly."
+      ],
+      "follow_up_questions": [
+        "Did you approve any of the prompts?"
+      ],
+      "escalation_criteria": "Escalate immediately if you approved an unexpected request.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "phishing",
+      "title": "Recognize and report a suspicious phishing email",
+      "category": "Security",
+      "operating_systems": [
+        "Any"
+      ],
+      "sources": [
+        "phish"
+      ],
+      "keywords": [
+        "phishing email",
+        "phishing",
+        "suspicious email",
+        "scam email",
+        "malicious attachment"
+      ],
+      "symptoms": [
+        "Message requests credentials or contains a suspicious attachment"
+      ],
+      "steps": [
+        "Avoid the links or attachments and do not reply.",
+        "Use OneIT's published reporting instructions from the official source below.",
+        "If you already entered credentials, contact OneIT promptly using a known official channel."
+      ],
+      "follow_up_questions": [
+        "Did you open anything or enter credentials? Do not share the credentials here."
+      ],
+      "escalation_criteria": "Escalate immediately if you entered credentials or approved a prompt.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "windows-error",
+      "title": "An application fails with a Windows error",
+      "category": "Software",
+      "operating_systems": [
+        "Windows"
+      ],
+      "sources": [
+        "windows"
+      ],
+      "keywords": [
+        "windows error",
+        "windows program wont open",
+        "windows app crash",
+        "windows application error"
+      ],
+      "symptoms": [
+        "Windows reports an application or compatibility error"
+      ],
+      "steps": [
+        "Write down the exact error code and the operation that triggered it.",
+        "Save other work and reopen the app once.",
+        "If allowed, use the relevant Windows Get Help troubleshooter and record its result."
+      ],
+      "follow_up_questions": [
+        "What is the exact Windows error code or message?"
+      ],
+      "escalation_criteria": "Escalate repeated crashes or a problem on a managed device.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "windows-bluetooth",
+      "title": "Windows Bluetooth device does not pair",
+      "category": "Hardware",
+      "operating_systems": [
+        "Windows"
+      ],
+      "sources": [
+        "windows"
+      ],
+      "keywords": [
+        "windows bluetooth",
+        "bluetooth not pairing",
+        "bluetooth device"
+      ],
+      "symptoms": [
+        "Accessory does not appear or pair"
+      ],
+      "steps": [
+        "Check accessory power and whether it is in its normal pairing mode.",
+        "Check if it is already connected to a different device.",
+        "Use Windows Bluetooth Get Help diagnostics if available."
+      ],
+      "follow_up_questions": [
+        "Does the accessory appear in the available Bluetooth devices list?"
+      ],
+      "escalation_criteria": "Escalate after testing a known-good accessory.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "windows-mic",
+      "title": "Windows cannot detect a microphone",
+      "category": "Hardware",
+      "operating_systems": [
+        "Windows"
+      ],
+      "sources": [
+        "mic"
+      ],
+      "keywords": [
+        "windows microphone",
+        "windows mic not detected",
+        "microphone not working",
+        "microphone",
+        "mic not working"
+      ],
+      "symptoms": [
+        "System input meter stays still or microphone is missing"
+      ],
+      "steps": [
+        "Check the microphone's physical mute and electrical connection.",
+        "In Windows Sound settings select the actual input and check the meter.",
+        "Check Privacy & security > Microphone for the app if permitted."
+      ],
+      "follow_up_questions": [
+        "Does the microphone appear under Windows Sound > Input?"
+      ],
+      "escalation_criteria": "Escalate if Windows never detects a known-good microphone.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "windows-sound-update",
+      "title": "Windows audio stopped after an update",
+      "category": "Hardware",
+      "operating_systems": [
+        "Windows"
+      ],
+      "sources": [
+        "winaudio"
+      ],
+      "keywords": [
+        "windows sound after update",
+        "audio stopped after windows update",
+        "windows no sound"
+      ],
+      "symptoms": [
+        "System output disappeared after an update"
+      ],
+      "steps": [
+        "Select the intended output in Windows Sound settings.",
+        "Check volume with a short sample from a different app.",
+        "Use Windows audio diagnostics if available and give IT the update timing."
+      ],
+      "follow_up_questions": [
+        "Is sound missing from all applications on the device?"
+      ],
+      "escalation_criteria": "Escalate when the output device disappears or diagnostics require administrator changes.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "mac-freeze",
+      "title": "An app freezes or quits on macOS",
+      "category": "Software",
+      "operating_systems": [
+        "macOS"
+      ],
+      "sources": [
+        "macapp"
+      ],
+      "keywords": [
+        "mac app freezes",
+        "macos app quits",
+        "mac app crash",
+        "macos troubleshooting"
+      ],
+      "symptoms": [
+        "One macOS application stops responding"
+      ],
+      "steps": [
+        "Save work in other applications before closing the affected app.",
+        "If needed, force quit only the unresponsive app, then reopen it once.",
+        "Record whether the failure happens with one document or any document."
+      ],
+      "follow_up_questions": [
+        "Does the same app fail when opened without the original document?"
+      ],
+      "escalation_criteria": "Escalate repeated failures after reopening or data loss.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "mac-camera",
+      "title": "Mac built-in camera is unavailable",
+      "category": "Hardware",
+      "operating_systems": [
+        "macOS"
+      ],
+      "sources": [
+        "maccamera",
+        "zoom"
+      ],
+      "keywords": [
+        "mac camera",
+        "macbook camera",
+        "mac built-in camera"
+      ],
+      "symptoms": [
+        "Built-in camera does not offer a preview"
+      ],
+      "steps": [
+        "Close other camera apps and check the selected camera.",
+        "Open Privacy & Security > Camera and check app permission if allowed.",
+        "Try another trusted app to determine whether the camera works system-wide."
+      ],
+      "follow_up_questions": [
+        "Does the green camera indicator turn on in any app?"
+      ],
+      "escalation_criteria": "Escalate if the built-in camera never appears or its indicator flashes unexpectedly.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "mac-wifi",
+      "title": "Mac joins Wi-Fi but cannot browse",
+      "category": "Network",
+      "operating_systems": [
+        "macOS"
+      ],
+      "sources": [
+        "macwifi"
+      ],
+      "keywords": [
+        "mac wifi",
+        "macbook wifi",
+        "macos wifi"
+      ],
+      "symptoms": [
+        "Mac appears connected but cannot access the internet"
+      ],
+      "steps": [
+        "Check which Wi-Fi network the Mac joined.",
+        "Run the built-in wireless diagnostics if the issue persists and you are allowed to do so.",
+        "Compare the same network on another device and record the result."
+      ],
+      "follow_up_questions": [
+        "Does the Mac show Wi-Fi recommendations or a specific error?"
+      ],
+      "escalation_criteria": "Escalate persistent failure on a managed Mac or on several devices.",
+      "last_reviewed": "2026-12-01"
+    },
+    {
+      "id": "mac-display",
+      "title": "Mac external display stays dark",
+      "category": "Hardware",
+      "operating_systems": [
+        "macOS"
+      ],
+      "sources": [
+        "macdisplay"
+      ],
+      "keywords": [
+        "mac external display",
+        "mac monitor black",
+        "macbook external monitor"
+      ],
+      "symptoms": [
+        "External display remains dark or unavailable on the Mac"
+      ],
+      "steps": [
+        "Confirm display power and a compatible cable.",
+        "Connect it directly rather than through the dock if practical.",
+        "Check Displays and the Mac's supported number of external screens."
+      ],
+      "follow_up_questions": [
+        "Does the display appear when connected directly?"
+      ],
+      "escalation_criteria": "Escalate if one known-good supported display still fails directly.",
+      "last_reviewed": "2026-12-01"
+    }
+  ]
+}

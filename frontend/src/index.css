@@ -301,3 +301,23 @@
 
 .auth-loading .connect-brand { justify-content: center; }
 .auth-loading p { display: flex; align-items: center; justify-content: center; gap: 9px; margin: 18px 0 0; }
+
+.login-demo-note { color: var(--muted); font-size: .875rem; }
+.login-demo-note strong { color: var(--ink); font-weight: 600; }
+.login-demo-note p { margin: .25rem 0 0; }
+.login-password-row { display: flex; align-items: center; gap: .65rem; }
+.login-password-row input { flex: 1; min-width: 0; }
+.login-card .login-password-row button { min-height: 0; white-space: nowrap; }
+
+.support-assistant .assistant-log { height: 360px; overscroll-behavior: contain; }
+.assistant-prompts { display: flex; flex-wrap: wrap; align-content: center; gap: 8px; margin: auto 0; }
+.assistant-message { max-width: 95%; }
+.assistant-message ol, .assistant-message ul { padding-inline-start: 1.35rem; margin: .55rem 0; }
+.assistant-message li { margin-block: .3rem; line-height: 1.45; }
+.assistant-links { margin-top: .55rem; }
+.assistant-links a { color: var(--blue); overflow-wrap: anywhere; }
+.assistant-actions { margin-top: 12px; flex-wrap: wrap; }
+.assistant-progress { display: flex; align-items: center; gap: .5rem; }
+.assistant-metrics { display: flex; flex-wrap: wrap; gap: 18px 28px; }
+.assistant-metrics dt { color: var(--muted); }
+.assistant-metrics dd { margin: .25rem 0 0; font-weight: 700; }

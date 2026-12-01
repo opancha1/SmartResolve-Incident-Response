@@ -14,7 +14,7 @@ export default function Dashboard({refresh,onDrilldown,canViewSecurity=true}){
   let active=true;
   Promise.allSettled([api('/dashboard'),api('/tickets'),api('/incidents'),api('/technicians'),api('/network-availability'),canViewSecurity?api('/security-events'):Promise.resolve([])]).then(([summary,tickets,incidents,technicians,network,security])=>{
    if(!active)return;
-   setData({metrics:summary.status==='fulfilled'?summary.value?.metrics:null,metricsError:summary.status==='rejected'?summary.reason.message:!summary.value?.metrics?'Dashboard metrics are unavailable.':'',checkedAt:new Date(),activity:summary.status==='fulfilled'?summary.value.recent_activity:null,tickets:records(tickets),incidents:records(incidents),technicians:records(technicians),availability:records(network),security:records(security),errors:[tickets,incidents,technicians,network,security].map(errorOf)});
+   setData({support:summary.status==='fulfilled'?summary.value.support_assistant:null,metrics:summary.status==='fulfilled'?summary.value?.metrics:null,metricsError:summary.status==='rejected'?summary.reason.message:!summary.value?.metrics?'Dashboard metrics are unavailable.':'',checkedAt:new Date(),activity:summary.status==='fulfilled'?summary.value.recent_activity:null,tickets:records(tickets),incidents:records(incidents),technicians:records(technicians),availability:records(network),security:records(security),errors:[tickets,incidents,technicians,network,security].map(errorOf)});
   });
   return()=>{active=false};
  },[refresh,canViewSecurity]);
@@ -42,6 +42,16 @@ export default function Dashboard({refresh,onDrilldown,canViewSecurity=true}){
    <section className="panel"><div className="panel-head"><div><h2>Technician assignments</h2><span>Open ticket counts and recorded availability</span></div></div>{technicianError?<ErrorState message={technicianError}/>:data.technicians.length?data.technicians.map(t=><div className="assignment" key={t.id}><div className="avatar small" aria-hidden="true">{t.name?.split(' ').map(x=>x[0]).join('')||'?'}</div><div className="technician-copy"><b>{t.name}</b><small>{t.specialization||'Specialization not recorded'} · {ticketError?'Ticket count unavailable':`${data.tickets.filter(ticket=>ticket.status!=='Resolved'&&ticket.assigned_technician===t.name).length} open tickets`}</small></div><Status value={typeof t.availability==='boolean'?(t.availability?'Available':'Unavailable'):'Unknown'}/></div>):<Empty>No technicians have been added.</Empty>}</section>
    <section className="panel"><div className="panel-head"><div><h2>Building availability</h2><span>Endpoint checks · simulated sources labeled below</span></div></div>{networkError?<ErrorState message={networkError}/>:<>{facilities.length?endpointRows(facilities):<Empty>No facility endpoints are configured.</Empty>}{tests.length>0&&<details className="test-endpoints"><summary>Demo / test endpoints ({tests.length})</summary>{endpointRows(tests)}</details>}</>}</section>
   </div>
+  {data.support?.sessions>0&&<section className="panel operations-security">
+   <div className="panel-head"><div><h2>Support assistant</h2><span>Resolution rate uses all conversations started.</span></div></div>
+   <dl className="assistant-metrics">
+    <div><dt>Conversations</dt><dd>{data.support.sessions}</dd></div>
+    <div><dt>Confirmed resolutions</dt><dd>{data.support.resolved}</dd></div>
+    <div><dt>Tickets submitted</dt><dd>{data.support.tickets}</dd></div>
+    <div><dt>Self-service resolution rate</dt><dd>{data.support.resolution_rate}%</dd></div>
+   </dl>
+   {data.support.categories.length>0&&<p>Common topics · {data.support.categories.map(item=>`${item.name} (${item.count})`).join(' · ')}</p>}
+  </section>}
   {canViewSecurity&&<section className="panel operations-security"><div className="panel-head"><div><h2>Security signals</h2><span>Recorded authentication and risk events</span></div><button className="link-button" onClick={()=>onDrilldown('security')}>View security →</button></div>{securityError?<ErrorState message={securityError}/>:data.security.length?data.security.slice(0,4).map(e=><div className="signal" key={e.id}><div><b>{e.event_type}</b><small>{e.username} · {e.location} · risk {e.risk_score}/100</small></div><Status value={e.severity}/></div>):<Empty>No security events have been recorded.</Empty>}</section>}
  </div>;
 }
